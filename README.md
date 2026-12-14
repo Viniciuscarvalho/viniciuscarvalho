@@ -19,6 +19,7 @@ Currently focused on AI Engineering, agents, evaluation, context engineering and
 ## Current Projects
 
 ### Developer Tools
+- 🧹 **[DevClean](https://github.com/Viniciuscarvalho/Devclean)** - tool for erase and clean your derived data and more from your Mac 
 - 🔼 **[job-radar](https://github.com/Viniciuscarvalho/job-radar)** - search your job with ATS correct
 - ➿ **[monozukuri](https://github.com/Viniciuscarvalho/monozukuri)** - ものづくり — autonomous feature delivery, the art of making things
 - 🏗️ **[seb](https://github.com/Viniciuscarvalho/seb)** - Software Engineer Building setup of AI systems
